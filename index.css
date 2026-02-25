@@ -1,0 +1,35 @@
+h1{
+    color: bisque;
+}
+h2{
+    color: aqua;
+}
+h3{
+    color: burlywood;
+}
+h4{
+    color: blueviolet;
+}
+h5{
+    color: crimson;
+}
+h6{
+    color: deeppink;
+}
+.p1{
+    color: chartreuse;
+}
+.p2{
+    color: crimson;
+}
+
+.img1{
+    width: 100px;
+    height: 100px;
+    
+}
+.img2{
+    width: 500px;
+    height: 500px;
+    
+}
